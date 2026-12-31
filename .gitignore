@@ -1,20 +1,14 @@
 .venv/
 __pycache__/
 *.pyc
-data/raw/
-data/extracted/
 runs/
-reports/figures/
-reports/*.json
-reports/*.csv
 logs/
-data/external_candidates/
-
-# Tidak dipublikasikan: data pribadi, dokumen kampus, dan draf lama
-Administrasi/
-Template/
-paper/
-proposal/Salinan DRAFT*
-proposal/review_latest.txt
 ~$*
 .env
+
+# Formulir berisi nomor HP dan email pribadi
+Administrasi/Form_Pengajuan_Judul*
+
+# Citra dataset pihak lain yang ditolak saat screening; manifest dan laporannya tetap disertakan
+data/external_candidates/*/*
+!data/external_candidates/*/sample_manifest.csv

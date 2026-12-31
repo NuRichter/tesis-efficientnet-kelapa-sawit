@@ -1,0 +1,696 @@
+{
+  "generated": "2026-12-09 09:40:08",
+  "seconds": 48.7,
+  "python": "3.13.17",
+  "counts": {
+    "PASS": 108,
+    "WARN": 4,
+    "INFO": 2
+  },
+  "results": [
+    {
+      "section": "A",
+      "check": "archive exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\NuRichter\\Documents\\Thesis Akbar\\data\\raw\\cp65skff89_v1.zip"
+    },
+    {
+      "section": "A",
+      "check": "archive size",
+      "status": "PASS",
+      "detail": "137,334,296 bytes (proposal: 137,334,296)"
+    },
+    {
+      "section": "A",
+      "check": "archive SHA-256",
+      "status": "PASS",
+      "detail": "60255f274e1a6663fec698599cb580b2c6ef4186d9f0a68a5085ef0d7b6e806b"
+    },
+    {
+      "section": "A",
+      "check": "CRC of every member",
+      "status": "PASS",
+      "detail": "all CRC-32 valid"
+    },
+    {
+      "section": "A",
+      "check": "no unsafe member paths",
+      "status": "PASS",
+      "detail": "0 unsafe"
+    },
+    {
+      "section": "A",
+      "check": "single top folder",
+      "status": "PASS",
+      "detail": "{'Image Dataset of Oil Palm Leaf Diseases': 1583}"
+    },
+    {
+      "section": "A",
+      "check": "member count / types",
+      "status": "PASS",
+      "detail": "1583 files, suffixes {'.jpg': 1583}"
+    },
+    {
+      "section": "D",
+      "check": "Python 3.13",
+      "status": "PASS",
+      "detail": "3.13.17 (C:\\Users\\NuRichter\\Documents\\Thesis Akbar\\.venv\\Scripts\\python.exe)"
+    },
+    {
+      "section": "D",
+      "check": "running inside project .venv",
+      "status": "PASS",
+      "detail": "C:\\Users\\NuRichter\\Documents\\Thesis Akbar\\.venv"
+    },
+    {
+      "section": "D",
+      "check": "package ImageHash",
+      "status": "PASS",
+      "detail": "4.3.2 (requires <5,>=4.3)"
+    },
+    {
+      "section": "D",
+      "check": "package Pillow",
+      "status": "PASS",
+      "detail": "12.3.0 (requires <13,>=11.3)"
+    },
+    {
+      "section": "D",
+      "check": "package PyYAML",
+      "status": "PASS",
+      "detail": "6.0.4 (requires <7,>=6)"
+    },
+    {
+      "section": "D",
+      "check": "package matplotlib",
+      "status": "PASS",
+      "detail": "3.11.2 (requires <4,>=3.10)"
+    },
+    {
+      "section": "D",
+      "check": "package numpy",
+      "status": "PASS",
+      "detail": "2.5.5 (requires <3,>=2.0)"
+    },
+    {
+      "section": "D",
+      "check": "package scipy",
+      "status": "PASS",
+      "detail": "1.18.1 (requires <2,>=1.13)"
+    },
+    {
+      "section": "D",
+      "check": "package python-docx",
+      "status": "PASS",
+      "detail": "1.2.0 (requires <2,>=1.2)"
+    },
+    {
+      "section": "D",
+      "check": "package tensorflow-cpu",
+      "status": "PASS",
+      "detail": "2.20.0 (requires <2.21,>=2.20)"
+    },
+    {
+      "section": "D",
+      "check": "pip check",
+      "status": "PASS",
+      "detail": "No broken requirements found."
+    },
+    {
+      "section": "D",
+      "check": "TensorFlow / Keras",
+      "status": "PASS",
+      "detail": "TF 2.20.0, Keras 3.16.0"
+    },
+    {
+      "section": "D",
+      "check": "compute devices",
+      "status": "WARN",
+      "detail": "['CPU:0'] - CPU only: TensorFlow >= 2.11 has no native Windows GPU; the RTX GPU needs WSL2 + CUDA (see README Environment)"
+    },
+    {
+      "section": "C",
+      "check": "manifest_final.csv hash == study_manifest.meta",
+      "status": "PASS",
+      "detail": "b63b4449db8396c36dc681d9038387ea3d55a32abba7dbf5aa1f2947ca66dc31"
+    },
+    {
+      "section": "C",
+      "check": "study_manifest.csv hash == splits/summary.json",
+      "status": "PASS",
+      "detail": "f2c313ed826b951caea5e561dcdba502d5ba0adab54570a910273e72202614af"
+    },
+    {
+      "section": "C",
+      "check": "image counts",
+      "status": "PASS",
+      "detail": "1583 = {'diseased': 899, 'healthy': 684}"
+    },
+    {
+      "section": "C",
+      "check": "holdout H = karton7 + Karton 15",
+      "status": "PASS",
+      "detail": "{('development', 'diseased'): 791, ('holdout', 'diseased'): 108, ('development', 'healthy'): 580, ('holdout', 'healthy'): 104}"
+    },
+    {
+      "section": "C",
+      "check": "holdout groups == configs/data.yaml",
+      "status": "PASS",
+      "detail": "['diseased::karton7 (108)', 'healthy::Karton 15 (104 Daun)']"
+    },
+    {
+      "section": "C",
+      "check": "holdout isolated by photo_id",
+      "status": "PASS",
+      "detail": "0 shared"
+    },
+    {
+      "section": "C",
+      "check": "holdout isolated by component_id",
+      "status": "PASS",
+      "detail": "0 shared"
+    },
+    {
+      "section": "C",
+      "check": "holdout isolated by source_group_id",
+      "status": "PASS",
+      "detail": "0 shared"
+    },
+    {
+      "section": "C",
+      "check": "no photo spans both labels",
+      "status": "PASS",
+      "detail": "0 photos"
+    },
+    {
+      "section": "C",
+      "check": "no exact duplicate images (SHA-256)",
+      "status": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "section": "C",
+      "check": "pHash 7-10 pairs reviewed",
+      "status": "WARN",
+      "detail": "5 pairs still 'pending' in data/audit/photo_merge_review.csv (visual review by the researcher)"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S1 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'validation': 206, 'train': 946, 'test': 205, 'unused': 14}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S1 file hash == summary",
+      "status": "PASS",
+      "detail": "09570d5c63b837df"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S1 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 84.88%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S1 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 543, 'healthy': 403}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S1 pipeline loader",
+      "status": "PASS",
+      "detail": "train=946 validation=206 test=205 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S2 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'test': 201, 'train': 946, 'validation': 204, 'unused': 20}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S2 file hash == summary",
+      "status": "PASS",
+      "detail": "22ca6e5c1ef66c1b"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S2 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S2 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 543, 'healthy': 403}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S2 pipeline loader",
+      "status": "PASS",
+      "detail": "train=946 validation=204 test=201 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S3 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'train': 946, 'validation': 258, 'test': 167}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S3 file hash == summary",
+      "status": "PASS",
+      "detail": "68d0e773f32003cc"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S3 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 0.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S3 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 543, 'healthy': 403}"
+    },
+    {
+      "section": "C",
+      "check": "seed42_S3 pipeline loader",
+      "status": "PASS",
+      "detail": "train=946 validation=258 test=167 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S1 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'validation': 206, 'test': 205, 'train': 960}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S1 file hash == summary",
+      "status": "PASS",
+      "detail": "0df120e388104490"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S1 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 85.85%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S1 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 554, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S1 pipeline loader",
+      "status": "PASS",
+      "detail": "train=960 validation=206 test=205 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S2 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'train': 960, 'validation': 204, 'test': 205, 'unused': 2}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S2 file hash == summary",
+      "status": "PASS",
+      "detail": "f069e2f9509ee84b"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S2 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S2 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 554, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S2 pipeline loader",
+      "status": "PASS",
+      "detail": "train=960 validation=204 test=205 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S3 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'train': 960, 'unused': 32, 'test': 187, 'validation': 192}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S3 file hash == summary",
+      "status": "PASS",
+      "detail": "d29b9ff9999c4af7"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S3 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 0.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S3 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 554, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed123_S3 pipeline loader",
+      "status": "PASS",
+      "detail": "train=960 validation=192 test=187 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S1 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'validation': 206, 'train': 935, 'test': 205, 'unused': 25}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S1 file hash == summary",
+      "status": "PASS",
+      "detail": "cd0832a85fc2b6d4"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S1 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 84.88%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S1 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 529, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S1 pipeline loader",
+      "status": "PASS",
+      "detail": "train=935 validation=206 test=205 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S2 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'validation': 209, 'train': 935, 'test': 201, 'unused': 26}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S2 file hash == summary",
+      "status": "PASS",
+      "detail": "644b01ae8576026e"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S2 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 100.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S2 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 529, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S2 pipeline loader",
+      "status": "PASS",
+      "detail": "train=935 validation=209 test=201 holdout=212"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S3 covers development once",
+      "status": "PASS",
+      "detail": "1371 rows {'train': 935, 'test': 231, 'validation': 181, 'unused': 24}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S3 file hash == summary",
+      "status": "PASS",
+      "detail": "30792e4cc311dc49"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S3 leakage manipulation holds",
+      "status": "PASS",
+      "detail": "test LE-foto 0.0%, LE-karton 0.0%, LE-sesi 100.0%"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S3 equalised train",
+      "status": "PASS",
+      "detail": "{'diseased': 529, 'healthy': 406}"
+    },
+    {
+      "section": "C",
+      "check": "seed2026_S3 pipeline loader",
+      "status": "PASS",
+      "detail": "train=935 validation=181 test=231 holdout=212"
+    },
+    {
+      "section": "F",
+      "check": "README reference proposal/Proposal Tesis - Kebocoran Data dan Strategi Transfer Learning EfficientNet.docx",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference docs/ANALISIS_MENDALAM.md",
+      "status": "WARN",
+      "detail": "MISSING"
+    },
+    {
+      "section": "F",
+      "check": "README reference legacy/v1_2026-11-22",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference data/raw/cp65skff89_v1.zip",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference data/extracted/Image Dataset of Oil Palm Leaf Diseases",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference data/manifest_final.csv",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference data/study_manifest.csv",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "README reference data/audit/photo_merge_review.csv",
+      "status": "PASS",
+      "detail": "exists"
+    },
+    {
+      "section": "F",
+      "check": "root PRD matches v2 design (54 runs, no MobileNetV2)",
+      "status": "WARN",
+      "detail": "PRD_Tesis_EfficientNet.md is still v1.2 (12 runs, MobileNetV2, weighted CE)"
+    },
+    {
+      "section": "B",
+      "check": "dataset root exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\NuRichter\\Documents\\Thesis Akbar\\data\\extracted\\Image Dataset of Oil Palm Leaf Diseases"
+    },
+    {
+      "section": "B",
+      "check": "path set == manifest",
+      "status": "PASS",
+      "detail": "1583 on disk, 0 missing, 0 extra"
+    },
+    {
+      "section": "B",
+      "check": "nothing else in data/extracted",
+      "status": "PASS",
+      "detail": "1583 files under data/extracted"
+    },
+    {
+      "section": "B",
+      "check": "file size == manifest",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "SHA-256 == manifest",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "Pillow verify+decode",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "width/height == manifest",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "mode RGB",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "pHash recomputed == manifest",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "B",
+      "check": "EXIF orientation neutral",
+      "status": "PASS",
+      "detail": "none rotated"
+    },
+    {
+      "section": "B",
+      "check": "TensorFlow decode_jpeg (pipeline decoder)",
+      "status": "PASS",
+      "detail": "1583/1583"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 weight file",
+      "status": "PASS",
+      "detail": "C:\\Users\\NuRichter\\.keras\\models\\efficientnetb0_notop.h5 (16,705,208 bytes)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 weight SHA-256",
+      "status": "INFO",
+      "detail": "0683edcf6151811fb3ddd6f098ac48df644d74592c4919a5acdee1c37554add2"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 FE trainable params",
+      "status": "PASS",
+      "detail": "2,562 (Table 3.8: 2,562)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 total params",
+      "status": "PASS",
+      "detail": "4,052,133 (Table 3.8: 4,052,133)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 PFT start layer present",
+      "status": "PASS",
+      "detail": "block6a_expand_conv"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 ImageNet weights actually loaded",
+      "status": "PASS",
+      "detail": "stem_conv |w| mean 0.3139 vs random 0.0708"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 deterministic inference",
+      "status": "PASS",
+      "detail": "max diff 0.00e+00"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 PFT trainable params",
+      "status": "PASS",
+      "detail": "3,132,446 (Table 3.8: 3,132,446)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB0 FFT trainable params",
+      "status": "PASS",
+      "detail": "3,968,094 (Table 3.8: 3,968,094)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 weight file",
+      "status": "PASS",
+      "detail": "C:\\Users\\NuRichter\\.keras\\models\\efficientnetb2_notop.h5 (31,790,344 bytes)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 weight SHA-256",
+      "status": "INFO",
+      "detail": "a87b533a256616bb897dc35a2e87130e6892d16e75576eba828b11e7f6288b14"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 FE trainable params",
+      "status": "PASS",
+      "detail": "2,818 (Table 3.8: 2,818)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 total params",
+      "status": "PASS",
+      "detail": "7,771,387 (Table 3.8: 7,771,387)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 PFT start layer present",
+      "status": "PASS",
+      "detail": "block6a_expand_conv"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 ImageNet weights actually loaded",
+      "status": "PASS",
+      "detail": "stem_conv |w| mean 0.3009 vs random 0.0702"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 deterministic inference",
+      "status": "PASS",
+      "detail": "max diff 0.00e+00"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 PFT trainable params",
+      "status": "PASS",
+      "detail": "6,243,356 (Table 3.8: 6,243,356)"
+    },
+    {
+      "section": "E",
+      "check": "EfficientNetB2 FFT trainable params",
+      "status": "PASS",
+      "detail": "7,636,244 (Table 3.8: 7,636,244)"
+    }
+  ]
+}

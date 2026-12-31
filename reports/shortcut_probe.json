@@ -1,0 +1,30 @@
+{
+  "note": "Reference probes; a CNN near these numbers may be exploiting acquisition cues.",
+  "capture_dates": [
+    [
+      "diseased",
+      "2024-03-28"
+    ],
+    [
+      "diseased",
+      "2024-04-04"
+    ],
+    [
+      "healthy",
+      "2024-04-18"
+    ]
+  ],
+  "metadata_auc_all_images": {
+    "width": 0.8717,
+    "height": 0.8725,
+    "size_bytes": 0.7919,
+    "bytes_per_px": 0.2715
+  },
+  "metadata_probe_holdout": {
+    "n": 212,
+    "accuracy": 0.7123,
+    "macro_f1": 0.7082,
+    "recall_diseased": 0.5833,
+    "recall_healthy": 0.8462
+  }
+}

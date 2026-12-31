@@ -1,0 +1,38 @@
+{
+  "ramam1011/oil-palm-disease": {
+    "files": 323,
+    "unique_sha256": 323,
+    "exact_dup_with_study": 0,
+    "near_dup_with_study_phash_le6": 0,
+    "decode_errors": 16,
+    "classes": {
+      "Dryness": 62,
+      "Healty": 91,
+      "Magnesium Deficiency": 109,
+      "Scale Insect": 61
+    }
+  },
+  "kvitbio06kvitbio/oil-palm-leaves": {
+    "files": 3410,
+    "unique_sha256": 682,
+    "exact_dup_with_study": 0,
+    "near_dup_with_study_phash_le6": 0,
+    "decode_errors": 0,
+    "classes": {
+      "B/deficiency": 66,
+      "B/excess": 422,
+      "B/normal": 194,
+      "K/deficiency": 243,
+      "K/excess": 125,
+      "K/normal": 314,
+      "Mg/deficiency": 54,
+      "Mg/excess": 317,
+      "Mg/normal": 311,
+      "N/deficiency": 295,
+      "N/excess": 24,
+      "N/normal": 363,
+      "P/excess": 509,
+      "P/normal": 173
+    }
+  }
+}
