@@ -1,0 +1,56 @@
+# Proposal v2: 3 split scenarios x 3 transfer-learning strategies x 2 backbones x 3 seeds = 54 models.
+# Config codes follow proposal Table 3.10. Legacy 12-run matrix: legacy/v1_2026-11-22/configs/.
+
+defaults:
+  batch_size: 16
+  dropout_rate: 0.3
+  max_epochs: 30
+  early_stopping_patience: 5
+  optimizer: adam
+  loss: categorical_crossentropy   # no class weights (proposal 1.5 point 8)
+  class_order: [healthy, diseased]  # index 1 = Sakit = positive class
+  monitor: val_macro_f1
+  monitor_mode: max
+  augmentation:                     # train subset only, online, never written to disk
+    horizontal_flip: true           # p = 0.5
+    rotation_degrees: 15            # uniform in [-15, +15] degrees
+    zoom: 0.10                      # uniform in [-10%, +10%], aspect ratio kept
+    brightness: 0.15                # additive shift in [-0.15, +0.15] x 255
+
+seeds: [42, 123, 2026]
+scenarios: [S1, S2, S3]
+
+backbones:
+  EfficientNetB0:
+    short: B0
+    input_size: 224
+    pft_from_layer: block6a_expand_conv
+  EfficientNetB2:
+    short: B2
+    input_size: 260
+    pft_from_layer: block6a_expand_conv
+
+strategies:
+  FE:
+    trainable: head
+    learning_rate: 0.001
+    init: imagenet
+  PFT:
+    trainable: from_layer      # backbone layers from pft_from_layer to top_conv + head
+    learning_rate: 0.00001
+    init: FE                   # best FE checkpoint of the same scenario/backbone/seed
+  FFT:
+    trainable: all             # whole backbone + head
+    learning_rate: 0.00001
+    init: FE
+
+# Batch normalisation stays frozen (inference mode) in every strategy.
+# Expected trainable parameters (proposal Table 3.8), checked at run time:
+expected_trainable_params:
+  EfficientNetB0: {FE: 2562, PFT: 3132446, FFT: 3968094}
+  EfficientNetB2: {FE: 2818, PFT: 6243356, FFT: 7636244}
+
+config_codes:   # scenario -> backbone -> strategy -> code
+  S1: {EfficientNetB0: {FE: E01, PFT: E02, FFT: E03}, EfficientNetB2: {FE: E04, PFT: E05, FFT: E06}}
+  S2: {EfficientNetB0: {FE: E07, PFT: E08, FFT: E09}, EfficientNetB2: {FE: E10, PFT: E11, FFT: E12}}
+  S3: {EfficientNetB0: {FE: E13, PFT: E14, FFT: E15}, EfficientNetB2: {FE: E16, PFT: E17, FFT: E18}}

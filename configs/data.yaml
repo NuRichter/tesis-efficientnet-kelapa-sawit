@@ -1,0 +1,11 @@
+study_manifest: data/study_manifest.csv     # built by src/study_manifest.py
+splits_dir: data/splits                      # built by src/make_splits.py
+dataset_root: data/extracted/Image Dataset of Oil Palm Leaf Diseases
+source_archive: data/raw/cp65skff89_v1.zip
+source_archive_sha256: 60255f274e1a6663fec698599cb580b2c6ef4186d9f0a68a5085ef0d7b6e806b
+labels: [healthy, diseased]
+holdout_groups:
+  - diseased::karton7 (108)
+  - healthy::Karton 15 (104 Daun)
+runs_dir: runs
+reports_dir: reports

@@ -1,0 +1,202 @@
+{
+  "source_manifest": "data/manifest_final.csv",
+  "source_manifest_sha256": "b63b4449db8396c36dc681d9038387ea3d55a32abba7dbf5aa1f2947ca66dc31",
+  "images": 1583,
+  "labels": {
+    "diseased": 899,
+    "healthy": 684
+  },
+  "photos": 526,
+  "photos_by_label": {
+    "healthy": 155,
+    "diseased": 371
+  },
+  "crops_per_photo": {
+    "2": 237,
+    "3": 143,
+    "4": 81,
+    "5": 46,
+    "6": 13,
+    "7": 5,
+    "13": 1
+  },
+  "photos_spanning_cartons": 11,
+  "components": [
+    "H_SH",
+    "H_SK",
+    "SH1",
+    "SH2",
+    "SH3",
+    "SH4",
+    "SH5",
+    "SH6",
+    "SH7",
+    "SK1",
+    "SK2",
+    "SK3",
+    "SK4",
+    "SK5",
+    "SK6",
+    "SK7"
+  ],
+  "component_members": {
+    "H_SH": [
+      "healthy::Karton 15 (104 Daun)"
+    ],
+    "H_SK": [
+      "diseased::karton7 (108)"
+    ],
+    "SH1": [
+      "healthy::Karton 11 (75 Daun)"
+    ],
+    "SH2": [
+      "healthy::Karton 12 (75 Daun)"
+    ],
+    "SH3": [
+      "healthy::Karton 13 (80 Daun)"
+    ],
+    "SH4": [
+      "healthy::Karton 14 (102 Daun)"
+    ],
+    "SH5": [
+      "healthy::Karton 16 (86 Daun)"
+    ],
+    "SH6": [
+      "healthy::Karton 17 (87 Daun)"
+    ],
+    "SH7": [
+      "healthy::Karton 18 (75 Daun)"
+    ],
+    "SK1": [
+      "diseased::karton1 (81)",
+      "diseased::karton2 (75)"
+    ],
+    "SK2": [
+      "diseased::karton 4 (75)",
+      "diseased::karton3(96)"
+    ],
+    "SK3": [
+      "diseased::karton5 (92)"
+    ],
+    "SK4": [
+      "diseased::karton6 (100)"
+    ],
+    "SK5": [
+      "diseased::karton8 (106)"
+    ],
+    "SK6": [
+      "diseased::karton9 (86)"
+    ],
+    "SK7": [
+      "diseased::karton10 (80)"
+    ]
+  },
+  "capture_date_by_label": {
+    "healthy": {
+      "2024-04-18": 684
+    },
+    "diseased": {
+      "2024-03-28": 419,
+      "2024-04-04": 480
+    }
+  },
+  "holdout_groups": [
+    "diseased::karton7 (108)",
+    "healthy::Karton 15 (104 Daun)"
+  ],
+  "development": {
+    "images": 1371,
+    "labels": {
+      "diseased": 791,
+      "healthy": 580
+    },
+    "photos": 470,
+    "components": 14
+  },
+  "holdout": {
+    "images": 212,
+    "labels": {
+      "diseased": 108,
+      "healthy": 104
+    },
+    "photos": 56
+  },
+  "holdout_isolation": {
+    "shared_photos": 0,
+    "shared_components": 0
+  },
+  "phash_merge_threshold": 6,
+  "merge_log": [
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00322",
+      "from": "IMG_20240328_163459_304 Bjpg",
+      "to": "IMG_20240328_163459_304",
+      "detail": "daun sakit (899)/karton3(96)/IMG_20240328_163459_304 Bjpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00449",
+      "from": "IMG_20240328_165958_480 Bjpg",
+      "to": "IMG_20240328_165958_480",
+      "detail": "daun sakit (899)/karton5 (92)/IMG_20240328_165958_480 Bjpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00468",
+      "from": "IMG_20240328_170041_845 Ajpg",
+      "to": "IMG_20240328_170041_845",
+      "detail": "daun sakit (899)/karton5 (92)/IMG_20240328_170041_845 Ajpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00471",
+      "from": "IMG_20240328_170052_535 Ajpg",
+      "to": "IMG_20240328_170052_535",
+      "detail": "daun sakit (899)/karton5 (92)/IMG_20240328_170052_535 Ajpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00483",
+      "from": "IMG_20240328_170118_925 Ajpg",
+      "to": "IMG_20240328_170118_925",
+      "detail": "daun sakit (899)/karton5 (92)/IMG_20240328_170118_925 Ajpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00736",
+      "from": "IMG_20240404_140218_802 Ajpg",
+      "to": "IMG_20240404_140218_802",
+      "detail": "daun sakit (899)/karton8 (106)/IMG_20240404_140218_802 Ajpg.jpg"
+    },
+    {
+      "rule": "filename_normalisation",
+      "image_id": "img_00857",
+      "from": "IMG_20240404_142530_740. Ajpg",
+      "to": "IMG_20240404_142530_740",
+      "detail": "daun sakit (899)/karton9 (86)/IMG_20240404_142530_740. Ajpg.jpg"
+    },
+    {
+      "rule": "truncated_millis",
+      "image_id": "",
+      "from": "IMG_20240404_145122_19",
+      "to": "IMG_20240404_145122_199",
+      "detail": "diseased::karton10 (80)"
+    },
+    {
+      "rule": "phash<=6",
+      "image_id": "",
+      "from": "Daun sehat (684)/Karton 14 (102 Daun)/1713412858398 B.jpg",
+      "to": "Daun sehat (684)/Karton 14 (102 Daun)/IMG_20240418_120001_987 C.jpg",
+      "detail": "hamming=4"
+    },
+    {
+      "rule": "phash<=6",
+      "image_id": "",
+      "from": "Daun sehat (684)/Karton 14 (102 Daun)/1713412858398 F.jpg",
+      "to": "Daun sehat (684)/Karton 14 (102 Daun)/IMG_20240418_120001_987 G.jpg",
+      "detail": "hamming=6"
+    }
+  ],
+  "pending_visual_review_pairs": 5
+}

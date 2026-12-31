@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/extracted/
+runs/
+reports/figures/
+reports/*.json
+reports/*.csv
+logs/
+data/external_candidates/
+
+# Tidak dipublikasikan: data pribadi, dokumen kampus, dan draf lama
+Administrasi/
+Template/
+paper/
+proposal/Salinan DRAFT*
+proposal/review_latest.txt
+~$*
+.env
+proposal/Proposal Tesis Revisi*

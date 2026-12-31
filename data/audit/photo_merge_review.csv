@@ -1,0 +1,6 @@
+image_a,image_b,relative_path_a,relative_path_b,label_a,label_b,same_carton,hamming_distance,review_status,decision,note
+img_00154,img_00376,daun sakit (899)/karton1 (81)/IMG_20240328_160743_432 A.jpg,daun sakit (899)/karton3(96)/IMG_20240328_163938_934 A.jpg,diseased,diseased,false,10,pending,,
+img_00851,img_00866,daun sakit (899)/karton9 (86)/IMG_20240404_142513_453 A.jpg,daun sakit (899)/karton9 (86)/IMG_20240404_142734_798 A.jpg,diseased,diseased,true,10,pending,,
+img_00854,img_00865,daun sakit (899)/karton9 (86)/IMG_20240404_142520_757 B.jpg,daun sakit (899)/karton9 (86)/IMG_20240404_142730_197 B.jpg,diseased,diseased,true,8,pending,,
+img_01039,img_01043,Daun sehat (684)/Karton 12 (75 Daun)/IMG_20240418_114023_689 B.jpg,Daun sehat (684)/Karton 12 (75 Daun)/IMG_20240418_114031_805 B.jpg,healthy,healthy,true,10,pending,,
+img_01134,img_01178,Daun sehat (684)/Karton 14 (102 Daun)/1713412858398 E.jpg,Daun sehat (684)/Karton 14 (102 Daun)/IMG_20240418_120001_987 F.jpg,healthy,healthy,true,10,pending,,

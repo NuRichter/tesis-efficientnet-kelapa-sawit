@@ -1,0 +1,519 @@
+{
+  "manifest": "data/study_manifest.csv",
+  "manifest_sha256": "f2c313ed826b951caea5e561dcdba502d5ba0adab54570a910273e72202614af",
+  "development_images": 1371,
+  "holdout_images": 212,
+  "seeds": {
+    "42": {
+      "equalised_train_per_class": {
+        "diseased": 543,
+        "healthy": 403
+      },
+      "scenarios": {
+        "S1": {
+          "file": "data/splits/seed42_S1.csv",
+          "sha256": "09570d5c63b837df7b495d4d66248c1bfd8850b424c2464676c6e0ac10824404",
+          "sizes": {
+            "train": 946,
+            "validation": 206,
+            "test": 205,
+            "unused": 14
+          },
+          "labels": {
+            "train": {
+              "diseased": 543,
+              "healthy": 403
+            },
+            "validation": {
+              "diseased": 119,
+              "healthy": 87
+            },
+            "test": {
+              "diseased": 118,
+              "healthy": 87
+            },
+            "unused": {
+              "diseased": 11,
+              "healthy": 3
+            }
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 84.88,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 86.89,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 85.37,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S2": {
+          "file": "data/splits/seed42_S2.csv",
+          "sha256": "22ca6e5c1ef66c1bd222469c7179ab86b75c09b7dd0a47eb673d8befddef49df",
+          "sizes": {
+            "train": 946,
+            "validation": 204,
+            "test": 201,
+            "unused": 20
+          },
+          "labels": {
+            "train": {
+              "diseased": 543,
+              "healthy": 403
+            },
+            "validation": {
+              "diseased": 119,
+              "healthy": 85
+            },
+            "test": {
+              "diseased": 116,
+              "healthy": 85
+            },
+            "unused": {
+              "diseased": 13,
+              "healthy": 7
+            }
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S3": {
+          "file": "data/splits/seed42_S3.csv",
+          "sha256": "68d0e773f32003cc509887ebbc271df1a9798f0c5a26ea1d50f670ba8b97a671",
+          "sizes": {
+            "train": 946,
+            "validation": 258,
+            "test": 167,
+            "unused": 0
+          },
+          "labels": {
+            "train": {
+              "diseased": 543,
+              "healthy": 403
+            },
+            "validation": {
+              "diseased": 156,
+              "healthy": 102
+            },
+            "test": {
+              "diseased": 92,
+              "healthy": 75
+            },
+            "unused": {}
+          },
+          "components": {
+            "train": [
+              "SH1",
+              "SH2",
+              "SH3",
+              "SH5",
+              "SH6",
+              "SK2",
+              "SK4",
+              "SK5",
+              "SK6",
+              "SK7"
+            ],
+            "validation": [
+              "SH4",
+              "SK1"
+            ],
+            "test": [
+              "SH7",
+              "SK3"
+            ]
+          },
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        }
+      }
+    },
+    "123": {
+      "equalised_train_per_class": {
+        "diseased": 554,
+        "healthy": 406
+      },
+      "scenarios": {
+        "S1": {
+          "file": "data/splits/seed123_S1.csv",
+          "sha256": "0df120e388104490e77e782e1758edfed2be7d5fad85d2af20b1dc2a39d5081e",
+          "sizes": {
+            "train": 960,
+            "validation": 206,
+            "test": 205,
+            "unused": 0
+          },
+          "labels": {
+            "train": {
+              "diseased": 554,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 119,
+              "healthy": 87
+            },
+            "test": {
+              "diseased": 118,
+              "healthy": 87
+            },
+            "unused": {}
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 85.85,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 85.92,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 85.85,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S2": {
+          "file": "data/splits/seed123_S2.csv",
+          "sha256": "f069e2f9509ee84b68063c0f4ff8904d039ddf0c15e285e013259e9e8df8dc60",
+          "sizes": {
+            "train": 960,
+            "validation": 204,
+            "test": 205,
+            "unused": 2
+          },
+          "labels": {
+            "train": {
+              "diseased": 554,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 118,
+              "healthy": 86
+            },
+            "test": {
+              "diseased": 118,
+              "healthy": 87
+            },
+            "unused": {
+              "diseased": 1,
+              "healthy": 1
+            }
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S3": {
+          "file": "data/splits/seed123_S3.csv",
+          "sha256": "d29b9ff9999c4af76a7fe42c6eb2432b008a6f4498804b8c2900bec27e4aa810",
+          "sizes": {
+            "train": 960,
+            "validation": 192,
+            "test": 187,
+            "unused": 32
+          },
+          "labels": {
+            "train": {
+              "diseased": 554,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 106,
+              "healthy": 86
+            },
+            "test": {
+              "diseased": 100,
+              "healthy": 87
+            },
+            "unused": {
+              "diseased": 31,
+              "healthy": 1
+            }
+          },
+          "components": {
+            "train": [
+              "SH1",
+              "SH2",
+              "SH3",
+              "SH4",
+              "SH7",
+              "SK1",
+              "SK2",
+              "SK3",
+              "SK6",
+              "SK7"
+            ],
+            "validation": [
+              "SH5",
+              "SK5"
+            ],
+            "test": [
+              "SH6",
+              "SK4"
+            ]
+          },
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        }
+      }
+    },
+    "2026": {
+      "equalised_train_per_class": {
+        "diseased": 529,
+        "healthy": 406
+      },
+      "scenarios": {
+        "S1": {
+          "file": "data/splits/seed2026_S1.csv",
+          "sha256": "cd0832a85fc2b6d442726bc78b1d11899f4f78029ce50ad6fc60cf82fc0d7e2a",
+          "sizes": {
+            "train": 935,
+            "validation": 206,
+            "test": 205,
+            "unused": 25
+          },
+          "labels": {
+            "train": {
+              "diseased": 529,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 119,
+              "healthy": 87
+            },
+            "test": {
+              "diseased": 118,
+              "healthy": 87
+            },
+            "unused": {
+              "diseased": 25
+            }
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 84.88,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 89.32,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 86.34,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S2": {
+          "file": "data/splits/seed2026_S2.csv",
+          "sha256": "644b01ae8576026e4f1ab7e1f00a6b98baf7281ba53bf35cb91e4ca706a07420",
+          "sizes": {
+            "train": 935,
+            "validation": 209,
+            "test": 201,
+            "unused": 26
+          },
+          "labels": {
+            "train": {
+              "diseased": 529,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 120,
+              "healthy": 89
+            },
+            "test": {
+              "diseased": 117,
+              "healthy": 84
+            },
+            "unused": {
+              "diseased": 25,
+              "healthy": 1
+            }
+          },
+          "components": null,
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 100.0,
+            "le_component": 100.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        },
+        "S3": {
+          "file": "data/splits/seed2026_S3.csv",
+          "sha256": "30792e4cc311dc495f684f513f717b152f2ab9fd2e913470c20dcf64dbaae165",
+          "sizes": {
+            "train": 935,
+            "validation": 181,
+            "test": 231,
+            "unused": 24
+          },
+          "labels": {
+            "train": {
+              "diseased": 529,
+              "healthy": 406
+            },
+            "validation": {
+              "diseased": 106,
+              "healthy": 75
+            },
+            "test": {
+              "diseased": 156,
+              "healthy": 75
+            },
+            "unused": {
+              "healthy": 24
+            }
+          },
+          "components": {
+            "train": [
+              "SH3",
+              "SH4",
+              "SH5",
+              "SH6",
+              "SH7",
+              "SK2",
+              "SK3",
+              "SK4",
+              "SK6",
+              "SK7"
+            ],
+            "validation": [
+              "SH1",
+              "SK5"
+            ],
+            "test": [
+              "SH2",
+              "SK1"
+            ]
+          },
+          "leakage_test": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_validation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "leakage_test_before_equalisation": {
+            "le_photo": 0.0,
+            "le_carton": 0.0,
+            "le_component": 0.0,
+            "le_session": 100.0
+          },
+          "manipulation_check": "pass"
+        }
+      }
+    }
+  }
+}
